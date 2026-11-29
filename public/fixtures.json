@@ -1,32 +1,8 @@
 {
-  "generatedAt": "2026-11-28T12:34:53Z",
-  "dateFrom": "2026-11-28",
-  "dateTo": "2026-12-12",
+  "generatedAt": "2026-11-29T12:48:16Z",
+  "dateFrom": "2026-11-29",
+  "dateTo": "2026-12-13",
   "matches": [
-    {
-      "kickoff": "2026-11-28T14:30:00Z",
-      "league": "Bundesliga",
-      "home": "Hamburger SV",
-      "away": "FC Bayern München"
-    },
-    {
-      "kickoff": "2026-11-28T19:45:00Z",
-      "league": "Serie A",
-      "home": "Inter",
-      "away": "Genoa CFC"
-    },
-    {
-      "kickoff": "2026-11-28T19:45:00Z",
-      "league": "Ligue 1",
-      "home": "Paris Saint-Germain",
-      "away": "FC Lorient"
-    },
-    {
-      "kickoff": "2026-11-28T20:00:00Z",
-      "league": "La Liga",
-      "home": "Real Madrid",
-      "away": "Deportivo Alavés"
-    },
     {
       "kickoff": "2026-11-29T12:00:00Z",
       "league": "Premier League",
@@ -35,15 +11,15 @@
     },
     {
       "kickoff": "2026-11-29T14:00:00Z",
-      "league": "Serie A",
-      "home": "US Sassuolo Calcio",
-      "away": "SSC Napoli"
-    },
-    {
-      "kickoff": "2026-11-29T14:00:00Z",
       "league": "Ligue 1",
       "home": "AJ Auxerre",
       "away": "Olympique de Marseille"
+    },
+    {
+      "kickoff": "2026-11-29T14:00:00Z",
+      "league": "Serie A",
+      "home": "US Sassuolo Calcio",
+      "away": "SSC Napoli"
     },
     {
       "kickoff": "2026-11-29T15:15:00Z",
@@ -84,14 +60,14 @@
     {
       "kickoff": "2026-12-02T19:30:00Z",
       "league": "Premier League",
-      "home": "Manchester City",
-      "away": "Leeds United FC"
+      "home": "Liverpool FC",
+      "away": "Sunderland AFC"
     },
     {
       "kickoff": "2026-12-02T19:30:00Z",
       "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Sunderland AFC"
+      "home": "Manchester City",
+      "away": "Leeds United FC"
     },
     {
       "kickoff": "2026-12-02T20:15:00Z",
@@ -173,15 +149,45 @@
     },
     {
       "kickoff": "2026-12-06T19:45:00Z",
+      "league": "Ligue 1",
+      "home": "Olympique de Marseille",
+      "away": "OGC Nice"
+    },
+    {
+      "kickoff": "2026-12-06T19:45:00Z",
       "league": "Serie A",
       "home": "AC Milan",
       "away": "Parma Calcio 1913"
     },
     {
-      "kickoff": "2026-12-06T19:45:00Z",
+      "kickoff": "2026-12-12T14:30:00Z",
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg"
+    },
+    {
+      "kickoff": "2026-12-12T15:00:00Z",
+      "league": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Leeds United FC"
+    },
+    {
+      "kickoff": "2026-12-12T16:15:00Z",
       "league": "Ligue 1",
-      "home": "Olympique de Marseille",
-      "away": "OGC Nice"
+      "home": "Paris Saint-Germain",
+      "away": "Paris FC"
+    },
+    {
+      "kickoff": "2026-12-12T17:30:00Z",
+      "league": "Premier League",
+      "home": "Manchester City",
+      "away": "Chelsea FC"
+    },
+    {
+      "kickoff": "2026-12-12T17:30:00Z",
+      "league": "La Liga",
+      "home": "Málaga CF",
+      "away": "FC Barcelona"
     }
   ]
 }
