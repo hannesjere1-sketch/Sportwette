@@ -1,12 +1,16 @@
 Schnäppchen-Regel: kaufen, wenn eine Karte mindestens X % unter ihrem fairen Preis liegt (eigener Dip, Markt herausgerechnet, ≥ 3,000 Coins netto), verkaufen, sobald sie ihn wieder erreicht (spätestens nach 12 h):
-  ab   8 %: 1515 Flips, brutto Ø +11.0 %, netto Ø +5.4 % (+10,813,660 Coins), netto im Plus 70 %, Ziel erreicht 59 %, Ø 7.3 h gehalten
-  ab  10 %: 1190 Flips, brutto Ø +11.4 %, netto Ø +5.8 % (+8,616,974 Coins), netto im Plus 68 %, Ziel erreicht 55 %, Ø 7.7 h gehalten
-  ab  15 %:  518 Flips, brutto Ø +13.5 %, netto Ø +7.8 % (+3,979,014 Coins), netto im Plus 67 %, Ziel erreicht 45 %, Ø 8.6 h gehalten
-  Markt gegenüber seinem fairen Preis: Heros +3.4 %, Icons +2.3 %
-    [kaufen] Laura Georges (Hero): 102,000 statt fair 114,000 (eigener Dip -13.9 %), max. kaufen bis 105,000, netto +6,300 Coins, Schwankung 4.7 %
-    [kaufen] Javier Mascherano (2) (Hero): 136,000 statt fair 148,600 (eigener Dip -11.9 %), max. kaufen bis 138,000, netto +5,170 Coins, Schwankung 10.8 %
+  ab   8 %: 1516 Flips, brutto Ø +11.0 %, netto Ø +5.4 % (+10,836,347 Coins), netto im Plus 70 %, Ziel erreicht 59 %, Ø 7.3 h gehalten
+  ab  10 %: 1189 Flips, brutto Ø +11.4 %, netto Ø +5.8 % (+8,659,986 Coins), netto im Plus 68 %, Ziel erreicht 55 %, Ø 7.7 h gehalten
+  ab  15 %:  518 Flips, brutto Ø +13.5 %, netto Ø +7.8 % (+3,956,214 Coins), netto im Plus 66 %, Ziel erreicht 45 %, Ø 8.6 h gehalten
+  Markt gegenüber seinem fairen Preis: Heros +2.5 %, Icons +0.8 %
+    [kaufen] Laura Georges (Hero): 103,000 statt fair 114,000 (eigener Dip -12.2 %), max. kaufen bis 105,000, netto +5,300 Coins, Schwankung 4.2 %
+    [kaufen] John Arne Riise (Hero): 57,000 statt fair 64,800 (eigener Dip -14.6 %), max. kaufen bis 58,500, netto +4,560 Coins, Schwankung 5.3 %
+    [kaufen] Bastian Schweinsteiger (2) (Icon): 128,000 statt fair 146,000 (eigener Dip -13.1 %), max. kaufen bis 132,000, netto +10,700 Coins, Schwankung 5.0 %
+    [kaufen] Fernando Hierro (Icon): 106,000 statt fair 117,000 (eigener Dip -10.2 %), max. kaufen bis 106,000, netto +5,150 Coins, Schwankung 4.2 %
+    [kaufen] Laura Georges (2) (Hero): 119,000 statt fair 133,000 (eigener Dip -13.1 %), max. kaufen bis 123,000, netto +7,350 Coins, Schwankung 5.5 %
+    [kaufen] Ricardo Carvalho (2) (Hero): 151,000 statt fair 166,400 (eigener Dip -11.8 %), max. kaufen bis 153,000, netto +7,080 Coins, Schwankung 16.2 %
 
-217 Karten (Icons und Heroes bis 500,000 Coins), 1612 Stunden mit Preisen. Alles ohne Steuer.
+217 Karten (Icons und Heroes bis 500,000 Coins), 1613 Stunden mit Preisen. Alles ohne Steuer.
 
 Stundenprofil (Preis gegenüber dem Niveau der umliegenden 3 Tage):
   00 Uhr    -0.3 %  ############
@@ -22,12 +26,12 @@ Stundenprofil (Preis gegenüber dem Niveau der umliegenden 3 Tage):
   10 Uhr    +0.7 %  ###########################
   11 Uhr    +0.6 %  ##########################
   12 Uhr    +0.4 %  ######################
-  13 Uhr    +0.0 %  ################
+  13 Uhr    +0.1 %  ##################
   14 Uhr    +0.0 %  ################
   15 Uhr    +0.0 %  ################
   16 Uhr    +0.0 %  ################
   17 Uhr    +0.0 %  ################
-  18 Uhr    -0.3 %  ############
+  18 Uhr    -0.2 %  ############
   19 Uhr    -0.6 %  ######
   20 Uhr    -1.0 %  
   21 Uhr    -0.7 %  #####
@@ -47,226 +51,226 @@ Beste Flips (kaufen → verkaufen, Unterschied ohne Steuer):
   Sa 20 Uhr → Mo 07 Uhr  (35 h halten): +3.1 %
 
 Ehrlicher Test (Stunden nur aus Vortagen gelernt, dann an neuen Tagen geflippt):
-  13159 Flips an 66 Tagen: Ø +1.5 %, sicher mindestens +1.1 %, Median +0.9 %, im Plus 55 %, zusammen +31,474,500 Coins
+  13165 Flips an 66 Tagen: Ø +1.5 %, sicher mindestens +1.1 %, Median +0.9 %, im Plus 55 %, zusammen +31,453,500 Coins
 
 Heros (133): billigste Stunde 20 Uhr -1.0 %, teuerste 08 Uhr +1.0 %
 Icons (84): billigste Stunde 20 Uhr -1.0 %, teuerste 07 Uhr +0.8 %
 
 Karte                       Typ        Preis   7T-Tief   7T-Hoch  billig  teuer   Spanne
-Henrik Larsson (2)          Hero     400,000   297,000   589,000     19h    05h   +4.1 %
-Peter Schmeichel (2)        Icon     341,000   291,000   460,000     20h    05h   +4.1 %
-Peter Schmeichel            Icon     310,000   273,000   419,000     19h    08h   +2.8 %
-Ronald Koeman (2)           Icon     300,000   208,000   361,000     21h    09h   +2.7 %
-Maicon                      Icon     290,000   268,000   384,000     18h    07h   +2.3 %
+Henrik Larsson (2)          Hero     395,000   297,000   589,000     19h    05h   +4.1 %
+Peter Schmeichel (2)        Icon     342,000   291,000   460,000     20h    05h   +4.1 %
+Peter Schmeichel            Icon     305,000   273,000   419,000     19h    08h   +2.8 %
+Ronald Koeman (2)           Icon     297,000   208,000   361,000     21h    09h   +2.7 %
+Maicon                      Icon     284,000   268,000   384,000     18h    07h   +2.3 %
 Gianluca Zambrotta (2)      Icon     268,000   218,000   362,000     14h    07h   +3.0 %
 Gianluca Zambrotta          Icon     254,000   191,000   307,000     19h    07h   +2.5 %
-Javier Zanetti (2)          Icon     251,000   196,000   360,000     20h    05h   +2.7 %
-David Beckham               Icon     245,000   204,000   301,000     20h    10h   +2.2 %
-Franco Baresi (2)           Icon     243,000   186,000   380,000     21h    12h   +1.8 %
-Carles Puyol (2)            Icon     232,000   198,000   371,000     20h    09h   +3.8 %
-Petr Čech (2)               Icon     214,000   199,000   341,000     21h    05h   +2.8 %
-Birgit Prinz (2)            Icon     211,000   154,000   267,000     22h    10h   +2.2 %
-Hugo Sánchez                Icon     205,000   155,000   239,000     22h    07h   +1.9 %
-Andriy Shevchenko (2)       Icon     204,000   129,000   241,000     15h    08h   +2.0 %
-Nadine Angerer (2)          Icon     203,000   158,000   256,000     21h    14h   +2.1 %
-Javier Zanetti              Icon     200,000   179,000   268,000     20h    07h   +2.8 %
+Javier Zanetti (2)          Icon     245,000   196,000   360,000     20h    05h   +2.7 %
+Carles Puyol (2)            Icon     239,000   198,000   371,000     20h    09h   +3.8 %
+Franco Baresi (2)           Icon     238,000   186,000   380,000     21h    12h   +1.7 %
+David Beckham               Icon     237,000   204,000   301,000     20h    10h   +2.3 %
+Petr Čech (2)               Icon     231,000   199,000   341,000     21h    05h   +2.8 %
+Bixente Lizarazu (2)        Hero     203,000   138,000   265,000     20h    06h   +4.5 %
+Birgit Prinz (2)            Icon     203,000   154,000   267,000     22h    10h   +2.2 %
+Javier Zanetti              Icon     197,000   179,000   268,000     20h    07h   +2.9 %
 Franco Baresi               Icon     197,000   160,000   251,000     20h    06h   +3.0 %
-Bobby Moore (2)             Icon     197,000   170,000   303,000     20h    07h   +2.2 %
-Petr Čech                   Icon     195,000   184,000   345,000     01h    07h   +2.0 %
+Andriy Shevchenko (2)       Icon     196,000   129,000   241,000     15h    08h   +2.0 %
+Bobby Moore (2)             Icon     195,000   170,000   303,000     20h    07h   +2.2 %
+Nadine Angerer (2)          Icon     195,000   158,000   256,000     21h    14h   +2.1 %
+Petr Čech                   Icon     191,000   184,000   345,000     01h    07h   +2.0 %
+Marco van Basten            Icon     190,000   156,000   208,000     01h    18h   +1.9 %
 Ronald Koeman               Icon     184,000   166,000   230,000     20h    09h   +3.2 %
-Bixente Lizarazu (2)        Hero     183,000   138,000   265,000     20h    06h   +4.5 %
-Julie Foudy (2)             Icon     180,000   114,000   196,000     20h    07h   +2.2 %
-Marco van Basten            Icon     179,000   156,000   208,000     01h    18h   +1.9 %
-Alessandro Nesta (2)        Icon     178,000   157,000   238,000     19h    12h   +3.3 %
 Carles Puyol                Icon     177,000   149,000   261,000     20h    09h   +2.7 %
+Alessandro Nesta (2)        Icon     173,000   157,000   238,000     19h    12h   +3.4 %
 Steffi Jones (2)            Icon     171,000   119,000   191,000     02h    14h   +2.2 %
-Gheorghe Hagi (2)           Icon     171,000   128,000   209,000     20h    07h   +3.5 %
-Ian Wright (2)              Icon     171,000   116,000   204,000     21h    07h   +3.4 %
-Ricardo Carvalho (2)        Hero     168,000   121,000   359,000     22h    09h   +4.3 %
+Hugo Sánchez                Icon     165,000   155,000   239,000     22h    07h   +1.9 %
 Alan Shearer (2)            Icon     164,000   127,000   230,000     21h    14h   +2.3 %
-Alessandro Nesta            Icon     162,000   139,000   194,000     20h    09h   +3.1 %
+Saeed Al Owairan            Hero     163,000   122,000   191,000     13h    03h   +1.9 %
+Ian Wright (2)              Icon     162,000   116,000   204,000     21h    07h   +3.4 %
 Emmanuel Petit (2)          Icon     160,000   144,000   214,000     21h    05h   +2.8 %
-Saeed Al Owairan            Hero     158,000   122,000   191,000     13h    03h   +1.9 %
-Dennis Bergkamp             Icon     155,000   130,000   208,000     20h    06h   +1.8 %
-John Barnes (2)             Icon     154,000   114,000   180,000     23h    04h   +3.1 %
-Rafael Márquez (2)          Hero     153,000   128,000   209,000     15h    08h   +4.0 %
-Bobby Moore                 Icon     151,000   125,000   177,000     21h    06h   +2.6 %
-Juan Román Riquelme (2)     Icon     151,000    94,000   176,000     01h    05h   +2.5 %
-Gabriel Batistuta (2)       Icon     149,000   132,000   208,000     19h    06h   +2.8 %
-Bixente Lizarazu            Hero     148,000   113,000   173,000     06h    15h   +1.8 %
-John Barnes                 Icon     145,000   103,000   145,000     20h    07h   +3.0 %
+Alessandro Nesta            Icon     158,000   139,000   194,000     20h    09h   +3.2 %
+Gabriel Batistuta (2)       Icon     158,000   132,000   208,000     19h    06h   +2.8 %
+Gheorghe Hagi (2)           Icon     158,000   128,000   209,000     20h    07h   +3.5 %
+Rafael Márquez (2)          Hero     156,000   128,000   209,000     15h    08h   +4.0 %
+Julie Foudy (2)             Icon     156,000   114,000   196,000     20h    07h   +2.2 %
+Gennaro Gattuso (2)         Icon     154,000   111,000   182,000     20h    08h   +3.3 %
+Bixente Lizarazu            Hero     151,000   113,000   173,000     06h    15h   +1.8 %
+Ricardo Carvalho (2)        Hero     151,000   121,000   359,000     22h    09h   +4.3 %
+Dennis Bergkamp             Icon     149,000   130,000   208,000     20h    06h   +1.8 %
+Fernando Hierro (2)         Icon     149,000   119,000   204,000     20h    08h   +4.1 %
+Bobby Moore                 Icon     147,000   125,000   177,000     21h    06h   +2.6 %
+Juan Román Riquelme (2)     Icon     147,000    94,000   176,000     01h    05h   +2.4 %
+John Barnes (2)             Icon     147,000   114,000   180,000     23h    04h   +3.1 %
 Claudio Marchisio (2)       Hero     145,000   118,000   172,000     20h    05h   +3.5 %
-Gennaro Gattuso (2)         Icon     144,000   111,000   182,000     20h    08h   +3.3 %
-Emmanuel Petit              Icon     140,000   124,000   185,000     20h    05h   +2.6 %
-Nadine Angerer              Icon     140,000   119,000   173,000     02h    08h   +2.8 %
-Mario Kempes (2)            Icon     140,000   100,000   190,000     20h    07h   +3.7 %
-Fernando Hierro (2)         Icon     137,000   119,000   204,000     20h    08h   +4.1 %
-Bastian Schweinsteiger (2)  Icon     136,000   133,000   210,000     19h    08h   +2.7 %
-Javier Mascherano (2)       Hero     136,000   109,000   216,000     22h    04h   +3.7 %
-Robin van Persie (2)        Icon     136,000   104,000   191,000     20h    07h   +3.9 %
-Diego Forlán (2)            Hero     136,000   106,000   180,000     23h    06h   +4.0 %
-Gabriel Batistuta           Icon     133,000   103,000   175,000     19h    07h   +2.0 %
-Laura Georges (2)           Hero     133,000   112,000   200,000     19h    12h   +3.2 %
-Andriy Shevchenko           Icon     131,000    96,500   158,000     20h    06h   +1.9 %
-Míchel Salgado (2)          Hero     129,000    80,000   160,000     22h    07h   +4.2 %
-Paul Scholes (2)            Icon     128,000   109,000   214,000     00h    05h   +2.1 %
-Frank Lampard               Icon     127,000   106,000   188,000     23h    09h   +2.1 %
-Bastian Schweinsteiger      Icon     125,000   114,000   177,000     20h    07h   +2.6 %
-Quaresma (2)                Hero     124,000    98,500   205,000     19h    09h   +3.1 %
+John Barnes                 Icon     139,000   103,000   145,000     20h    07h   +3.0 %
+Nadine Angerer              Icon     138,000   119,000   173,000     02h    08h   +2.8 %
+Javier Mascherano (2)       Hero     138,000   109,000   216,000     22h    04h   +3.7 %
+Ricardo Carvalho            Hero     137,000   103,000   171,000     20h    10h   +2.8 %
+Mario Kempes (2)            Icon     136,000   100,000   190,000     20h    07h   +3.7 %
+Emmanuel Petit              Icon     133,000   124,000   185,000     20h    05h   +2.6 %
+Frank Lampard               Icon     131,000   106,000   188,000     23h    09h   +2.1 %
+Míchel Salgado (2)          Hero     131,000    80,000   160,000     22h    07h   +4.2 %
+Diego Forlán (2)            Hero     131,000   106,000   180,000     23h    06h   +4.0 %
+Bastian Schweinsteiger (2)  Icon     128,000   128,000   210,000     19h    08h   +2.7 %
+Gabriel Batistuta           Icon     128,000   103,000   175,000     19h    07h   +2.0 %
+Robin van Persie (2)        Icon     127,000   104,000   191,000     20h    07h   +3.9 %
+Paul Scholes (2)            Icon     126,000   109,000   214,000     00h    05h   +2.1 %
+Andriy Shevchenko           Icon     123,000    96,500   158,000     20h    06h   +1.9 %
+Bastian Schweinsteiger      Icon     121,000   114,000   177,000     20h    07h   +2.6 %
 Xabi Alonso (2)             Icon     121,000   100,000   174,000     01h    06h   +3.1 %
-Gheorghe Hagi               Icon     119,000   103,000   151,000     20h    00h   +1.5 %
-Ledley King (2)             Hero     118,000   107,000   235,000     21h    09h   +2.6 %
-Steffi Jones                Icon     117,000   107,000   154,000     19h    11h   +1.4 %
-Fernando Hierro             Icon     116,000   108,000   147,000     19h    11h   +3.3 %
-Julie Foudy                 Icon     115,000   101,000   151,000     20h    06h   +2.1 %
-Ricardo Carvalho            Hero     114,000   103,000   171,000     20h    10h   +2.8 %
+Laura Georges (2)           Hero     119,000   112,000   200,000     19h    12h   +3.2 %
+Joe Cole (2)                Hero     118,000    95,000   138,000     20h    08h   +4.2 %
+Gheorghe Hagi               Icon     117,000   103,000   151,000     20h    00h   +1.5 %
+Quaresma (2)                Hero     117,000    98,500   205,000     19h    09h   +3.1 %
+Steffi Jones                Icon     117,000   107,000   154,000     19h    10h   +1.5 %
+Rafael Márquez              Hero     115,000    97,000   146,000     02h    09h   +3.4 %
+Gennaro Gattuso             Icon     114,000    94,000   143,000     21h    08h   +2.5 %
+Birgit Prinz                Icon     114,000    98,000   122,000     20h    08h   +3.9 %
 Jean-Pierre Papin (2)       Icon     114,000   106,000   178,000     23h    07h   +3.3 %
-Harry Kewell (2)            Hero     114,000   105,000   230,000     23h    07h   +1.9 %
-Pavel Nedvěd (2)            Icon     113,000    92,500   130,000     21h    07h   +4.0 %
-Jürgen Kohler (2)           Hero     113,000    94,000   160,000     22h    11h   +2.1 %
-Gennaro Gattuso             Icon     111,000    94,000   143,000     21h    08h   +2.5 %
-Birgit Prinz                Icon     111,000    98,000   122,000     20h    08h   +3.9 %
-Hernán Crespo (2)           Icon     111,000    81,500   120,000     20h    07h   +3.7 %
-Michael Laudrup (2)         Icon     111,000    88,500   126,000     20h    07h   +2.7 %
-Robin van Persie            Icon     110,000    88,500   176,000     20h    08h   +2.3 %
-Capdevila (2)               Hero     110,000    76,000   119,000     19h    07h   +4.6 %
+Harry Kewell (2)            Hero     113,000   105,000   230,000     23h    07h   +1.9 %
+Ledley King (2)             Hero     112,000   107,000   235,000     21h    09h   +2.6 %
+Pavel Nedvěd (2)            Icon     110,000    92,500   130,000     21h    07h   +4.0 %
+Jürgen Kohler (2)           Hero     110,000    94,000   160,000     22h    11h   +2.1 %
+Julie Foudy                 Icon     110,000   101,000   151,000     20h    06h   +2.1 %
 Claudio Marchisio           Hero     109,000    99,000   135,000     04h    08h   +1.4 %
-Paul Scholes                Icon     109,000    95,500   150,000     20h    11h   +2.2 %
-Rafael Márquez              Hero     108,000    97,000   146,000     02h    09h   +3.4 %
-Joe Cole (2)                Hero     107,000    95,000   138,000     20h    08h   +4.2 %
-Simone Laudehr (2)          Hero     106,000    80,000   121,000     20h    17h   +3.0 %
+Capdevila (2)               Hero     109,000    76,000   119,000     19h    07h   +4.6 %
+Paul Scholes                Icon     107,000    95,500   150,000     20h    11h   +2.2 %
+Miroslav Klose (2)          Icon     107,000    87,000   125,000     20h    09h   +2.9 %
+Fernando Hierro             Icon     106,000   106,000   147,000     19h    11h   +3.3 %
+Robin van Persie            Icon     106,000    88,500   176,000     20h    00h   +2.3 %
+Michael Laudrup (2)         Icon     106,000    88,500   126,000     20h    07h   +2.7 %
 Ian Rush (2)                Icon     106,000    90,500   121,000     22h    07h   +3.6 %
 Mario Kempes                Icon     106,000    90,000   129,000     20h    09h   +3.1 %
-Geoff Hurst (2)             Icon     103,000    75,000   108,000     20h    07h   +3.2 %
-Quaresma                    Hero     102,000    82,000   105,000     01h    14h   +1.8 %
-Laura Georges               Hero     102,000   100,000   155,000     20h    11h   +2.9 %
-Jorge Campos (2)            Hero     102,000    48,000   137,000     23h    10h   +4.4 %
-Miroslav Klose (2)          Icon     100,000    87,000   127,000     20h    09h   +2.9 %
-Rudi Völler                 Hero      99,500    89,000   138,000     08h    19h   +1.2 %
-Míchel Salgado              Hero      98,500    68,000   116,000     21h    12h   +2.8 %
-Ian Wright                  Icon      97,500    81,000   121,000     20h    09h   +1.4 %
-Xabi Alonso                 Icon      97,500    93,000   117,000     20h    09h   +1.9 %
-Capdevila                   Hero      97,000    71,500   109,000     01h    09h   +2.1 %
-Gary Lineker (2)            Icon      97,000    85,500   117,000     02h    10h   +4.0 %
-Ruud van Nistelrooy (2)     Icon      96,000    78,500   133,000     20h    14h   +2.6 %
-Luis Hernández (2)          Hero      96,000    56,000   134,000     23h    09h   +4.4 %
-Sonia Bompastor (2)         Hero      96,000    65,000   104,000     21h    10h   +5.8 %
-Robert Pirès (2)            Icon      95,500    80,000   124,000     23h    07h   +4.9 %
-Harry Kewell                Hero      95,000    69,000   104,000     05h    14h   +2.1 %
-Javier Mascherano           Hero      94,500    83,000   120,000     20h    17h   +1.7 %
-Ledley King                 Hero      92,500    86,000   175,000     20h    11h   +2.0 %
-Enzo Francescoli (2)        Hero      90,500    74,000   109,000     21h    09h   +3.7 %
-Ellen White (2)             Icon      90,000    75,500    95,000     01h    08h   +3.1 %
+Laura Georges               Hero     103,000   100,000   155,000     20h    11h   +2.9 %
+Jorge Campos (2)            Hero     103,000    48,000   137,000     23h    10h   +4.6 %
+Simone Laudehr (2)          Hero     102,000    80,000   121,000     20h    17h   +3.0 %
+Quaresma                    Hero      99,500    82,000   105,000     01h    14h   +1.8 %
+Luis Hernández (2)          Hero      99,000    56,000   134,000     23h    09h   +4.4 %
+Míchel Salgado              Hero      99,000    68,000   116,000     21h    12h   +2.9 %
+Ruud van Nistelrooy (2)     Icon      98,500    78,500   133,000     20h    14h   +2.6 %
+Xabi Alonso                 Icon      98,000    93,000   117,000     20h    10h   +2.1 %
+Hernán Crespo (2)           Icon      97,000    81,500   120,000     20h    07h   +3.7 %
+Ian Wright                  Icon      96,500    81,000   121,000     20h    09h   +1.4 %
+Capdevila                   Hero      96,000    71,500   109,000     01h    09h   +2.0 %
+Gary Lineker (2)            Icon      95,000    85,500   117,000     02h    10h   +4.0 %
+Rudi Völler                 Hero      94,000    89,000   138,000     08h    19h   +1.2 %
+Harry Kewell                Hero      94,000    69,000   104,000     05h    14h   +2.1 %
+Javier Mascherano           Hero      93,500    83,000   120,000     20h    17h   +1.7 %
+Robert Pirès (2)            Icon      93,500    80,000   124,000     23h    07h   +4.9 %
+Geoff Hurst (2)             Icon      92,500    75,000   108,000     20h    07h   +3.2 %
+Ellen White (2)             Icon      91,500    75,500    95,000     01h    12h   +3.1 %
+Enzo Francescoli (2)        Hero      91,500    74,000   109,000     21h    09h   +3.7 %
+Ledley King                 Hero      90,500    86,000   175,000     20h    11h   +2.0 %
 Juan Román Riquelme         Icon      89,500    76,500    98,500     23h    07h   +2.9 %
+Sonia Bompastor (2)         Hero      89,500    65,000   104,000     21h    10h   +5.8 %
 Pavel Nedvěd                Icon      89,000    74,500    94,500     20h    07h   +3.1 %
-Jean-Pierre Papin           Icon      87,000    79,000   113,000     01h    13h   +1.4 %
-Alan Shearer                Icon      81,000    74,500    98,500     20h    08h   +1.5 %
-Joe Cole                    Hero      80,500    61,500    97,000     03h    08h   +2.6 %
-John Arne Riise (2)         Hero      80,500    61,500    86,500     23h    06h   +4.3 %
-Miroslav Klose              Icon      78,500    70,500    82,500     01h    07h   +2.7 %
-Carlos Tévez                Hero      78,500    73,500   173,000     19h    13h   +2.2 %
-Hernán Crespo               Icon      78,500    72,000    97,500     17h    11h   +2.1 %
+Jean-Pierre Papin           Icon      87,000    79,000   113,000     01h    09h   +1.5 %
+Alan Shearer                Icon      83,000    74,500    98,500     20h    08h   +1.5 %
+John Arne Riise (2)         Hero      81,000    61,500    86,500     23h    06h   +4.3 %
+Carlos Tévez                Hero      78,500    73,500   173,000     19h    13h   +2.1 %
 Ruud van Nistelrooy         Icon      77,500    72,500    88,500     20h    06h   +2.2 %
-Gary Lineker                Icon      77,000    71,500    82,000     00h    07h   +1.4 %
-Robert Pirès                Icon      76,500    72,500    89,500     19h    11h   +2.3 %
-Michael Laudrup             Icon      76,500    70,500    85,500     20h    17h   +2.1 %
-Uli Hoeneß (2)              Hero      76,500    65,500    95,500     20h    07h   +4.4 %
+Gary Lineker                Icon      77,500    71,500    82,000     00h    07h   +1.4 %
+Robert Pirès                Icon      77,000    72,500    89,500     19h    11h   +2.3 %
+Joe Cole                    Hero      77,000    61,500    97,000     03h    08h   +2.6 %
+Miroslav Klose              Icon      76,500    70,500    82,500     01h    07h   +2.7 %
 Geoff Hurst                 Icon      76,500    70,500    78,500     02h    06h   +2.1 %
-Ian Rush                    Icon      76,000    70,500    78,500     19h    08h   +1.6 %
+Michael Laudrup             Icon      76,000    70,500    85,500     20h    17h   +2.1 %
+Sonia Bompastor             Hero      76,000    52,000    84,000     21h    16h   +2.6 %
 Diego Milito (2)            Hero      76,000    66,000    86,000     23h    13h   +3.0 %
-Ellen White                 Icon      75,500    70,500    79,500     19h    07h   +1.9 %
+Ian Rush                    Icon      75,500    70,500    78,500     19h    08h   +1.6 %
+Hernán Crespo               Icon      75,500    72,000    97,500     17h    11h   +2.1 %
 Jürgen Kohler               Hero      75,000    50,500    84,000     04h    09h   +2.5 %
-Sonia Bompastor             Hero      72,500    52,000    84,000     21h    16h   +2.6 %
+Ellen White                 Icon      74,500    70,500    79,500     19h    07h   +1.9 %
+Uli Hoeneß (2)              Hero      71,500    65,500    95,500     20h    07h   +4.4 %
+Diego Forlán                Hero      69,500    54,500    80,500     04h    07h   +2.5 %
 Gianluca Vialli (2)         Hero      69,500    58,500    97,000     03h    13h   +2.2 %
-Iván Zamorano (2)           Hero      68,500    51,500    90,000     23h    07h   +3.9 %
 Alex Scott (2)              Hero      68,500    44,250    73,000     19h    07h   +4.0 %
-Nadine Keßler (2)           Hero      66,500    50,500    94,000     22h    08h   +3.6 %
-Diego Forlán                Hero      64,500    54,500    80,500     04h    07h   +2.5 %
+Iván Zamorano (2)           Hero      66,500    51,500    90,000     23h    07h   +3.9 %
+Nadine Keßler (2)           Hero      66,000    50,500    94,000     22h    08h   +3.6 %
+Esteban Cambiasso (2)       Hero      64,500    52,500    75,000     23h    09h   +2.9 %
 Guti (2)                    Hero      63,500    53,000    67,500     20h    07h   +2.7 %
-John Arne Riise             Hero      63,000    50,500    77,000     20h    12h   +2.4 %
-Rui Costa (2)               Hero      63,000    53,500    69,500     19h    11h   +3.9 %
-Park Ji Sung (2)            Hero      63,000    52,500    68,500     22h    07h   +5.0 %
-Steve McManaman (2)         Hero      61,500    43,250    72,500     20h    08h   +6.5 %
-Uli Hoeneß                  Hero      61,500    47,000    63,500     01h    16h   +2.0 %
-Jamie Carragher (2)         Hero      61,000    38,000    69,000     20h    07h   +3.8 %
-Esteban Cambiasso (2)       Hero      61,000    52,500    75,000     23h    09h   +2.9 %
-Celia Šašić (2)             Hero      61,000    55,000    73,500     04h    12h   +2.8 %
-Louisa Necib (2)            Hero      59,500    39,000    61,000     20h    08h   +2.9 %
-Fernando Morientes (2)      Hero      58,500    49,750    66,000     19h    08h   +6.0 %
-DaMarcus Beasley (2)        Hero      56,500    27,250    64,500     21h    08h   +6.0 %
-Esteban Cambiasso           Hero      55,500    43,250    64,000     05h    00h   +2.4 %
-Henrik Larsson              Hero      55,500    45,250    59,500     19h    07h   +2.0 %
-Patrick Kluivert (2)        Hero      55,500    41,500    65,000     19h    08h   +4.1 %
-Robbie Keane (2)            Hero      55,000    51,500    84,000     22h    07h   +3.9 %
-Jari Litmanen (2)           Hero      55,000    48,250   116,000     00h    09h   +3.3 %
-Park Ji Sung                Hero      49,750    43,000    59,000     02h    17h   +3.4 %
-Davor Šuker (2)             Hero      49,250    30,750    57,000     21h    07h   +3.9 %
-Landon Donovan (2)          Hero      48,000    41,250    57,000     00h    11h   +3.5 %
-Jerzy Dudek (2)             Hero      47,500    38,750    59,000     20h    06h   +5.8 %
-Pablo Aimar (2)             Hero      46,750    34,500    54,500     23h    08h   +5.6 %
-Jamie Carragher             Hero      46,000    34,250    53,000     18h    11h   +2.9 %
-Enzo Francescoli            Hero      44,500    36,750    52,000     19h    12h   +3.1 %
-Louisa Necib                Hero      43,750    32,750    44,500     04h    14h   +2.4 %
-Tim Howard (2)              Hero      43,750    29,250    43,750     19h    07h   +4.7 %
-Alex Scott                  Hero      43,000    33,000    55,000     18h    09h   +1.5 %
-Peter Crouch (2)            Hero      42,500    33,750    50,000     20h    06h   +5.1 %
+Uli Hoeneß                  Hero      63,500    47,000    63,500     01h    16h   +2.0 %
+Steve McManaman (2)         Hero      62,500    43,250    72,500     20h    08h   +6.5 %
+Rui Costa (2)               Hero      61,500    53,500    69,500     19h    11h   +3.9 %
+Celia Šašić (2)             Hero      61,500    55,000    73,500     04h    12h   +2.8 %
+Park Ji Sung (2)            Hero      60,000    52,500    68,500     22h    07h   +5.0 %
+Robbie Keane (2)            Hero      59,000    51,500    84,000     22h    07h   +3.9 %
+Fernando Morientes (2)      Hero      59,000    49,750    66,000     19h    08h   +6.0 %
+Jamie Carragher (2)         Hero      58,500    38,250    69,000     20h    07h   +3.8 %
+Louisa Necib (2)            Hero      58,500    39,000    61,000     20h    08h   +2.9 %
+John Arne Riise             Hero      57,000    50,500    77,000     20h    11h   +1.9 %
+Esteban Cambiasso           Hero      55,500    44,000    64,000     05h    00h   +2.4 %
+Patrick Kluivert (2)        Hero      54,500    41,500    65,000     19h    08h   +4.1 %
+Henrik Larsson              Hero      54,000    45,250    59,500     19h    07h   +2.0 %
+Jari Litmanen (2)           Hero      54,000    48,250   116,000     00h    09h   +3.3 %
+DaMarcus Beasley (2)        Hero      53,000    30,750    64,500     21h    08h   +6.0 %
+Park Ji Sung                Hero      51,500    43,000    59,000     02h    17h   +3.4 %
+Jamie Carragher             Hero      50,000    34,250    53,000     18h    11h   +2.9 %
+Davor Šuker (2)             Hero      46,250    30,750    57,000     21h    07h   +3.9 %
+Pablo Aimar (2)             Hero      46,000    34,500    54,500     23h    08h   +5.6 %
+Jerzy Dudek (2)             Hero      44,750    38,750    59,000     20h    06h   +5.8 %
+Enzo Francescoli            Hero      44,250    36,750    52,000     19h    12h   +3.0 %
+Landon Donovan (2)          Hero      43,500    41,250    57,000     00h    11h   +3.5 %
+Alex Scott                  Hero      42,750    33,000    55,000     18h    09h   +1.5 %
 Hidetoshi Nakata (2)        Hero      42,250    29,750    50,500     00h    09h   +5.7 %
-Steve McManaman             Hero      41,750    36,000    52,500     19h    01h   +3.0 %
-Roy Makaay (2)              Hero      41,500    34,750    48,750     20h    07h   +4.9 %
-Jill Scott (2)              Hero      41,250    29,250    47,250     21h    06h   +5.5 %
-Guti                        Hero      40,750    28,750    41,750     23h    07h   +2.3 %
-Robbie Keane                Hero      40,250    35,250    70,500     06h    12h   +3.0 %
-Luis Hernández              Hero      39,500    28,500    47,000     00h    06h   +3.2 %
-Jorge Campos                Hero      39,500    32,250    42,000     23h    09h   +3.5 %
-Jerzy Dudek                 Hero      39,000    30,250    46,250     20h    16h   +3.6 %
-Rui Costa                   Hero      38,250    33,750    46,750     04h    15h   +3.7 %
+Steve McManaman             Hero      42,000    36,000    52,500     19h    01h   +3.0 %
+Jill Scott (2)              Hero      40,750    29,250    47,250     21h    06h   +5.5 %
+Roy Makaay (2)              Hero      40,500    34,750    48,750     20h    07h   +4.6 %
+Robbie Keane                Hero      40,250    35,250    70,500     06h    12h   +2.9 %
+Peter Crouch (2)            Hero      40,000    33,750    50,000     20h    06h   +5.1 %
+Guti                        Hero      39,750    28,750    41,750     23h    12h   +2.4 %
+Tim Howard (2)              Hero      39,750    29,250    43,750     19h    07h   +4.7 %
+Louisa Necib                Hero      39,500    32,750    44,500     04h    14h   +2.6 %
+Rui Costa                   Hero      39,000    33,750    46,750     04h    15h   +3.7 %
+Jorge Campos                Hero      39,000    32,250    42,000     23h    09h   +3.5 %
+Luis Hernández              Hero      38,000    28,500    47,000     00h    06h   +3.2 %
 Freddie Ljungberg (2)       Hero      37,250    25,750    44,500     21h    08h   +5.2 %
-Ole Gunnar Solskjær (2)     Hero      37,000    25,500    38,750     18h    07h   +4.5 %
-Dimitar Berbatov (2)        Hero      37,000    26,750    41,500     22h    07h   +4.5 %
-Mario Gomez (2)             Hero      36,500    23,750    40,250     20h    12h   +4.0 %
+Jerzy Dudek                 Hero      37,000    30,250    46,250     20h    16h   +3.6 %
+Mario Gomez (2)             Hero      36,500    23,750    40,250     20h    12h   +4.3 %
+Dimitar Berbatov (2)        Hero      36,250    26,750    41,500     22h    07h   +4.5 %
 DaMarcus Beasley            Hero      35,500    24,500    38,000     20h    08h   +2.5 %
-Gianluca Vialli             Hero      35,000    27,750    39,750     21h    12h   +3.3 %
-Ludovic Giuly (2)           Hero      34,750    24,250    41,750     20h    09h   +4.8 %
-Simone Laudehr              Hero      34,500    25,000    38,250     22h    10h   +2.7 %
+Ole Gunnar Solskjær (2)     Hero      35,000    25,500    38,750     18h    07h   +4.5 %
+Gianluca Vialli             Hero      34,500    27,750    39,750     21h    12h   +3.3 %
+Ludovic Giuly (2)           Hero      34,500    24,250    41,750     20h    09h   +4.8 %
 Dirk Kuyt (2)               Hero      33,750    17,250   110,000     20h    06h   +4.1 %
-Sami Al Jaber (2)           Hero      33,500    27,750    40,750     21h    13h   +6.4 %
-Peter Crouch                Hero      32,750    19,750    37,250     20h    21h   +2.6 %
+Simone Laudehr              Hero      33,250    25,000    38,250     22h    10h   +2.7 %
+Sami Al Jaber (2)           Hero      33,000    27,750    40,750     21h    13h   +6.4 %
 Tim Howard                  Hero      32,250    23,250    36,250     19h    10h   +3.4 %
+Peter Crouch                Hero      31,250    19,750    37,250     20h    21h   +2.6 %
 Nadine Keßler               Hero      30,250    21,750    32,000     05h    14h   +3.0 %
 Fara Williams (2)           Hero      30,250    20,250    35,750     20h    08h   +6.4 %
-Freddie Ljungberg           Hero      30,000    19,500    31,750     23h    00h   +3.5 %
+Diego Milito                Hero      29,500    18,500    29,500     03h    09h   +2.6 %
 Juan Sebastián Verón (2)    Hero      29,250    22,750    32,250     20h    06h   +4.1 %
-Iván Zamorano               Hero      29,250    24,000    32,250     21h    12h   +2.9 %
 Tomáš Rosický (2)           Hero      29,000    20,750    31,500     22h    08h   +4.8 %
-Diego Milito                Hero      28,250    18,500    29,500     03h    09h   +2.7 %
-Davor Šuker                 Hero      27,750    21,500    35,500     02h    12h   +2.6 %
-Clint Dempsey (2)           Hero      27,250    18,500    34,250     22h    08h   +3.5 %
+Freddie Ljungberg           Hero      28,750    19,500    31,750     23h    00h   +3.5 %
+Davor Šuker                 Hero      27,750    21,500    35,500     02h    12h   +2.7 %
+Clint Dempsey (2)           Hero      27,750    18,500    34,250     22h    08h   +3.5 %
+Iván Zamorano               Hero      27,750    24,000    32,250     21h    12h   +2.8 %
 Mario Mandžukić (2)         Hero      27,000    18,750    34,250     23h    09h   +2.2 %
+Celia Šašić                 Hero      26,250    20,000    30,250     05h    15h   +2.7 %
 Pablo Aimar                 Hero      26,000    21,250    30,250     09h    08h   +2.1 %
-Celia Šašić                 Hero      26,000    20,000    30,250     05h    15h   +2.7 %
-Oliver Bierhoff (2)         Hero      25,000    18,500    28,500     21h    12h   +2.0 %
-Ole Gunnar Solskjær         Hero      24,750    18,000    27,500     22h    10h   +3.0 %
+Oliver Bierhoff (2)         Hero      25,750    18,500    28,500     21h    12h   +2.3 %
+Ole Gunnar Solskjær         Hero      25,250    18,000    27,500     22h    10h   +3.0 %
 Claudio Pizarro (2)         Hero      24,750    17,250    30,500     21h    10h   +4.7 %
+Dimitar Berbatov            Hero      24,250    17,750    24,750     20h    07h   +3.6 %
 Roy Makaay                  Hero      23,750    18,250    27,000     05h    07h   +2.3 %
-Dimitar Berbatov            Hero      23,500    17,750    24,750     20h    07h   +3.6 %
-Tim Cahill (2)              Hero      23,500    19,250    27,500     23h    08h   +4.3 %
-Fernando Morientes          Hero      23,250    18,750    26,500     01h    09h   +2.5 %
-Hidetoshi Nakata            Hero      22,750    16,750    25,500     03h    09h   +2.4 %
-Patrick Kluivert            Hero      22,500    17,750    25,250     06h    09h   +2.8 %
-Nwankwo Kanu (2)            Hero      22,500    18,750    26,750     03h    11h   +2.6 %
-Jill Scott                  Hero      21,500    17,750    25,500     05h    12h   +2.4 %
+Fernando Morientes          Hero      23,750    18,750    26,500     01h    09h   +2.5 %
+Patrick Kluivert            Hero      23,000    17,750    25,250     06h    09h   +2.8 %
+Jill Scott                  Hero      22,500    17,750    25,500     05h    08h   +2.3 %
+Tim Cahill (2)              Hero      22,500    19,250    27,500     23h    08h   +4.3 %
+Hidetoshi Nakata            Hero      22,250    16,750    25,500     03h    09h   +2.4 %
 Ludovic Giuly               Hero      21,000    17,000    22,000     04h    09h   +2.3 %
-Jari Litmanen               Hero      21,000    16,250    26,000     04h    11h   +2.8 %
-Landon Donovan              Hero      21,000    16,500    22,000     20h    11h   +3.8 %
-Mario Gomez                 Hero      20,500    16,750    22,250     02h    10h   +3.7 %
-Fara Williams               Hero      20,250    15,750    21,000     22h    10h   +2.6 %
+Juan Sebastián Verón        Hero      21,000    17,000    22,250     20h    10h   +3.5 %
+Landon Donovan              Hero      20,500    16,500    22,000     20h    11h   +3.8 %
+Jari Litmanen               Hero      20,250    16,250    26,000     04h    11h   +2.6 %
+Nwankwo Kanu (2)            Hero      20,250    18,750    26,750     03h    11h   +2.6 %
+Mario Gomez                 Hero      19,750    16,750    22,250     02h    10h   +3.7 %
 Dirk Kuyt                   Hero      19,750    16,000    26,250     04h    16h   +3.1 %
 Sami Al Jaber               Hero      19,750    15,750    21,000     20h    07h   +4.0 %
-Clint Dempsey               Hero      19,500    14,000    19,500     22h    08h   +3.1 %
-Claudio Pizarro             Hero      19,500    14,750    20,250     04h    11h   +3.8 %
-Mario Mandžukić             Hero      19,250    15,750    20,500     03h    13h   +3.6 %
-Juan Sebastián Verón        Hero      19,250    17,000    22,250     20h    10h   +3.5 %
-Oliver Bierhoff             Hero      19,000    14,750    19,250     04h    11h   +2.7 %
-Tomáš Rosický               Hero      18,750    15,000    19,250     04h    10h   +2.9 %
-Tim Cahill                  Hero      18,500    14,500    19,750     04h    09h   +4.2 %
-Nwankwo Kanu                Hero      18,250    15,500    20,000     02h    10h   +3.0 %
+Fara Williams               Hero      19,750    15,750    21,000     22h    10h   +2.6 %
+Mario Mandžukić             Hero      19,000    15,750    20,500     03h    13h   +3.6 %
+Nwankwo Kanu                Hero      19,000    15,500    20,000     02h    10h   +3.0 %
+Clint Dempsey               Hero      18,750    14,000    19,500     22h    08h   +3.1 %
+Claudio Pizarro             Hero      18,750    14,750    20,250     04h    11h   +3.8 %
+Oliver Bierhoff             Hero      18,500    14,750    19,250     04h    11h   +2.7 %
+Tim Cahill                  Hero      18,250    14,500    19,750     04h    09h   +4.2 %
+Tomáš Rosický               Hero      17,500    15,000    19,250     04h    10h   +2.9 %
