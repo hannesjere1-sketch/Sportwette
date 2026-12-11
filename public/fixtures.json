@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T19:03:45Z",
-  "dateFrom": "2026-12-10",
-  "dateTo": "2026-12-24",
+  "generatedAt": "2026-12-11T20:17:52Z",
+  "dateFrom": "2026-12-11",
+  "dateTo": "2026-12-25",
   "matches": [
     {
       "kickoff": "2026-12-12T14:30:00Z",
@@ -35,15 +35,15 @@
     },
     {
       "kickoff": "2026-12-13T14:00:00Z",
-      "league": "Serie A",
-      "home": "Inter",
-      "away": "Torino FC"
-    },
-    {
-      "kickoff": "2026-12-13T14:00:00Z",
       "league": "Premier League",
       "home": "Arsenal",
       "away": "AFC Bournemouth"
+    },
+    {
+      "kickoff": "2026-12-13T14:00:00Z",
+      "league": "Serie A",
+      "home": "Inter",
+      "away": "Torino FC"
     },
     {
       "kickoff": "2026-12-13T16:30:00Z",
@@ -107,15 +107,15 @@
     },
     {
       "kickoff": "2026-12-19T17:30:00Z",
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC"
-    },
-    {
-      "kickoff": "2026-12-19T17:30:00Z",
       "league": "Bundesliga",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund"
+    },
+    {
+      "kickoff": "2026-12-19T17:30:00Z",
+      "league": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC"
     },
     {
       "kickoff": "2026-12-19T20:00:00Z",
