@@ -1,49 +1,19 @@
 {
-  "generatedAt": "2026-12-12T19:06:29Z",
-  "dateFrom": "2026-12-12",
-  "dateTo": "2026-12-26",
+  "generatedAt": "2026-12-13T18:39:52Z",
+  "dateFrom": "2026-12-13",
+  "dateTo": "2026-12-27",
   "matches": [
     {
-      "kickoff": "2026-12-12T14:30:00Z",
-      "league": "Bundesliga",
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg"
-    },
-    {
-      "kickoff": "2026-12-12T15:00:00Z",
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Leeds United FC"
-    },
-    {
-      "kickoff": "2026-12-12T16:15:00Z",
-      "league": "Ligue 1",
-      "home": "Paris Saint-Germain",
-      "away": "Paris FC"
-    },
-    {
-      "kickoff": "2026-12-12T17:30:00Z",
-      "league": "Premier League",
-      "home": "Manchester City",
-      "away": "Chelsea FC"
-    },
-    {
-      "kickoff": "2026-12-12T17:30:00Z",
-      "league": "La Liga",
-      "home": "Málaga CF",
-      "away": "FC Barcelona"
+      "kickoff": "2026-12-13T14:00:00Z",
+      "league": "Serie A",
+      "home": "Inter",
+      "away": "Torino FC"
     },
     {
       "kickoff": "2026-12-13T14:00:00Z",
       "league": "Premier League",
       "home": "Arsenal",
       "away": "AFC Bournemouth"
-    },
-    {
-      "kickoff": "2026-12-13T14:00:00Z",
-      "league": "Serie A",
-      "home": "Inter",
-      "away": "Torino FC"
     },
     {
       "kickoff": "2026-12-13T16:30:00Z",
@@ -53,15 +23,15 @@
     },
     {
       "kickoff": "2026-12-13T19:45:00Z",
-      "league": "Serie A",
-      "home": "SSC Napoli",
-      "away": "AC Milan"
-    },
-    {
-      "kickoff": "2026-12-13T19:45:00Z",
       "league": "Ligue 1",
       "home": "Olympique Lyonnais",
       "away": "Olympique de Marseille"
+    },
+    {
+      "kickoff": "2026-12-13T19:45:00Z",
+      "league": "Serie A",
+      "home": "SSC Napoli",
+      "away": "AC Milan"
     },
     {
       "kickoff": "2026-12-13T20:00:00Z",
@@ -140,6 +110,18 @@
       "league": "La Liga",
       "home": "RC Deportivo La Coruña",
       "away": "Real Madrid"
+    },
+    {
+      "kickoff": "2026-12-26T17:30:00Z",
+      "league": "Premier League",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC"
+    },
+    {
+      "kickoff": "2026-12-26T20:00:00Z",
+      "league": "Premier League",
+      "home": "Newcastle United FC",
+      "away": "Manchester City"
     }
   ]
 }
