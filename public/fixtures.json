@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-18T10:11:39Z",
-  "dateFrom": "2026-12-18",
-  "dateTo": "2027-01-01",
+  "generatedAt": "2026-12-19T09:45:14Z",
+  "dateFrom": "2026-12-19",
+  "dateTo": "2027-01-02",
   "matches": [
-    {
-      "kickoff": "2026-12-18T19:30:00Z",
-      "league": "Bundesliga",
-      "home": "FC Bayern München",
-      "away": "SV Werder Bremen"
-    },
-    {
-      "kickoff": "2026-12-18T19:45:00Z",
-      "league": "Serie A",
-      "home": "US Lecce",
-      "away": "Inter"
-    },
     {
       "kickoff": "2026-12-19T15:00:00Z",
       "league": "Premier League",
