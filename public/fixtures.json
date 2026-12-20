@@ -1,44 +1,8 @@
 {
-  "generatedAt": "2026-12-19T09:45:14Z",
-  "dateFrom": "2026-12-19",
-  "dateTo": "2027-01-02",
+  "generatedAt": "2026-12-20T09:49:59Z",
+  "dateFrom": "2026-12-20",
+  "dateTo": "2027-01-03",
   "matches": [
-    {
-      "kickoff": "2026-12-19T15:00:00Z",
-      "league": "Premier League",
-      "home": "Manchester City",
-      "away": "Hull City AFC"
-    },
-    {
-      "kickoff": "2026-12-19T15:15:00Z",
-      "league": "La Liga",
-      "home": "Valencia CF",
-      "away": "FC Barcelona"
-    },
-    {
-      "kickoff": "2026-12-19T17:00:00Z",
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Como 1907"
-    },
-    {
-      "kickoff": "2026-12-19T17:30:00Z",
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC"
-    },
-    {
-      "kickoff": "2026-12-19T17:30:00Z",
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund"
-    },
-    {
-      "kickoff": "2026-12-19T20:00:00Z",
-      "league": "La Liga",
-      "home": "FC Barcelona",
-      "away": "Real Sociedad de Fútbol"
-    },
     {
       "kickoff": "2026-12-20T16:30:00Z",
       "league": "Premier League",
@@ -92,6 +56,36 @@
       "league": "Premier League",
       "home": "Aston Villa FC",
       "away": "Liverpool FC"
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Ipswich Town FC"
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Coventry City FC"
+    },
+    {
+      "kickoff": "2027-01-02T16:00:00Z",
+      "league": "Ligue 1",
+      "home": "Stade Brestois 29",
+      "away": "Olympique de Marseille"
+    },
+    {
+      "kickoff": "2027-01-02T19:45:00Z",
+      "league": "Serie A",
+      "home": "AC Monza",
+      "away": "AC Milan"
+    },
+    {
+      "kickoff": "2027-01-02T20:00:00Z",
+      "league": "La Liga",
+      "home": "FC Barcelona",
+      "away": "FC Barcelona"
     }
   ]
 }
