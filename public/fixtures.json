@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-20T09:49:59Z",
-  "dateFrom": "2026-12-20",
-  "dateTo": "2027-01-03",
+  "generatedAt": "2026-12-21T11:22:30Z",
+  "dateFrom": "2026-12-21",
+  "dateTo": "2027-01-04",
   "matches": [
-    {
-      "kickoff": "2026-12-20T16:30:00Z",
-      "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Manchester United FC"
-    },
-    {
-      "kickoff": "2026-12-20T19:45:00Z",
-      "league": "Serie A",
-      "home": "Atalanta BC",
-      "away": "SSC Napoli"
-    },
-    {
-      "kickoff": "2026-12-20T20:00:00Z",
-      "league": "La Liga",
-      "home": "RC Deportivo La Coruña",
-      "away": "Real Madrid"
-    },
     {
       "kickoff": "2026-12-26T17:30:00Z",
       "league": "Premier League",
@@ -86,6 +68,36 @@
       "league": "La Liga",
       "home": "FC Barcelona",
       "away": "FC Barcelona"
+    },
+    {
+      "kickoff": "2027-01-03T11:30:00Z",
+      "league": "Serie A",
+      "home": "Inter",
+      "away": "US Sassuolo Calcio"
+    },
+    {
+      "kickoff": "2027-01-03T15:15:00Z",
+      "league": "La Liga",
+      "home": "Real Madrid",
+      "away": "Getafe CF"
+    },
+    {
+      "kickoff": "2027-01-03T16:30:00Z",
+      "league": "Premier League",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur FC"
+    },
+    {
+      "kickoff": "2027-01-03T17:00:00Z",
+      "league": "Serie A",
+      "home": "Parma Calcio 1913",
+      "away": "SSC Napoli"
+    },
+    {
+      "kickoff": "2027-01-03T19:45:00Z",
+      "league": "Ligue 1",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain"
     }
   ]
 }
