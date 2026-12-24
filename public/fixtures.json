@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T11:03:11Z",
-  "dateFrom": "2026-12-23",
-  "dateTo": "2027-01-06",
+  "generatedAt": "2026-12-24T11:04:19Z",
+  "dateFrom": "2026-12-24",
+  "dateTo": "2027-01-07",
   "matches": [
     {
       "kickoff": "2026-12-26T17:30:00Z",
@@ -116,6 +116,18 @@
       "league": "Premier League",
       "home": "Sunderland AFC",
       "away": "Liverpool FC"
+    },
+    {
+      "kickoff": "2027-01-06T19:45:00Z",
+      "league": "Serie A",
+      "home": "SS Lazio",
+      "away": "Inter"
+    },
+    {
+      "kickoff": "2027-01-06T20:15:00Z",
+      "league": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Manchester City"
     }
   ]
 }
