@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-26T10:44:17Z",
-  "dateFrom": "2026-12-26",
-  "dateTo": "2027-01-09",
+  "generatedAt": "2026-12-27T10:50:00Z",
+  "dateFrom": "2026-12-27",
+  "dateTo": "2027-01-10",
   "matches": [
-    {
-      "kickoff": "2026-12-26T17:30:00Z",
-      "league": "Premier League",
-      "home": "Hull City AFC",
-      "away": "Liverpool FC"
-    },
-    {
-      "kickoff": "2026-12-26T20:00:00Z",
-      "league": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Manchester City"
-    },
     {
       "kickoff": "2026-12-27T19:00:00Z",
       "league": "Premier League",
@@ -42,14 +30,14 @@
     {
       "kickoff": "2027-01-02T15:00:00Z",
       "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Ipswich Town FC"
+      "home": "Liverpool FC",
+      "away": "Coventry City FC"
     },
     {
       "kickoff": "2027-01-02T15:00:00Z",
       "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Coventry City FC"
+      "home": "Arsenal",
+      "away": "Ipswich Town FC"
     },
     {
       "kickoff": "2027-01-02T16:00:00Z",
@@ -140,6 +128,24 @@
       "league": "Bundesliga",
       "home": "Borussia Dortmund",
       "away": "1. FSV Mainz 05"
+    },
+    {
+      "kickoff": "2027-01-09T17:00:00Z",
+      "league": "Serie A",
+      "home": "AS Roma",
+      "away": "AC Milan"
+    },
+    {
+      "kickoff": "2027-01-09T17:30:00Z",
+      "league": "Bundesliga",
+      "home": "Borussia Mönchengladbach",
+      "away": "FC Bayern München"
+    },
+    {
+      "kickoff": "2027-01-09T20:00:00Z",
+      "league": "La Liga",
+      "home": "Real Madrid",
+      "away": "Levante UD"
     }
   ]
 }
