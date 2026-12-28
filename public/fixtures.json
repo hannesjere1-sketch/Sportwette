@@ -1,14 +1,8 @@
 {
-  "generatedAt": "2026-12-27T10:50:00Z",
-  "dateFrom": "2026-12-27",
-  "dateTo": "2027-01-10",
+  "generatedAt": "2026-12-28T12:40:25Z",
+  "dateFrom": "2026-12-28",
+  "dateTo": "2027-01-11",
   "matches": [
-    {
-      "kickoff": "2026-12-27T19:00:00Z",
-      "league": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "Arsenal"
-    },
     {
       "kickoff": "2026-12-29T20:15:00Z",
       "league": "Premier League",
@@ -30,14 +24,14 @@
     {
       "kickoff": "2027-01-02T15:00:00Z",
       "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Coventry City FC"
+      "home": "Arsenal",
+      "away": "Ipswich Town FC"
     },
     {
       "kickoff": "2027-01-02T15:00:00Z",
       "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Ipswich Town FC"
+      "home": "Liverpool FC",
+      "away": "Coventry City FC"
     },
     {
       "kickoff": "2027-01-02T16:00:00Z",
@@ -146,6 +140,24 @@
       "league": "La Liga",
       "home": "Real Madrid",
       "away": "Levante UD"
+    },
+    {
+      "kickoff": "2027-01-10T15:15:00Z",
+      "league": "La Liga",
+      "home": "FC Barcelona",
+      "away": "Real Betis Balompié"
+    },
+    {
+      "kickoff": "2027-01-10T19:45:00Z",
+      "league": "Serie A",
+      "home": "Inter",
+      "away": "Juventus FC"
+    },
+    {
+      "kickoff": "2027-01-10T20:00:00Z",
+      "league": "La Liga",
+      "home": "CA Osasuna",
+      "away": "FC Barcelona"
     }
   ]
 }
