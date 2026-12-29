@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T12:40:25Z",
-  "dateFrom": "2026-12-28",
-  "dateTo": "2027-01-11",
+  "generatedAt": "2026-12-29T11:50:57Z",
+  "dateFrom": "2026-12-29",
+  "dateTo": "2027-01-12",
   "matches": [
     {
       "kickoff": "2026-12-29T20:15:00Z",
@@ -158,6 +158,12 @@
       "league": "La Liga",
       "home": "CA Osasuna",
       "away": "FC Barcelona"
+    },
+    {
+      "kickoff": "2027-01-11T19:45:00Z",
+      "league": "Serie A",
+      "home": "Udinese Calcio",
+      "away": "SSC Napoli"
     }
   ]
 }
