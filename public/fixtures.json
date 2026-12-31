@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-30T11:26:38Z",
-  "dateFrom": "2026-12-30",
-  "dateTo": "2027-01-13",
+  "generatedAt": "2026-12-31T11:45:16Z",
+  "dateFrom": "2026-12-31",
+  "dateTo": "2027-01-14",
   "matches": [
-    {
-      "kickoff": "2026-12-30T19:30:00Z",
-      "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Arsenal"
-    },
-    {
-      "kickoff": "2026-12-30T20:15:00Z",
-      "league": "Premier League",
-      "home": "Aston Villa FC",
-      "away": "Liverpool FC"
-    },
     {
       "kickoff": "2027-01-02T15:00:00Z",
       "league": "Premier League",
@@ -164,6 +152,12 @@
       "league": "Bundesliga",
       "home": "1. FC Köln",
       "away": "Borussia Dortmund"
+    },
+    {
+      "kickoff": "2027-01-13T19:30:00Z",
+      "league": "Bundesliga",
+      "home": "FC Bayern München",
+      "away": "Bayer 04 Leverkusen"
     }
   ]
 }
