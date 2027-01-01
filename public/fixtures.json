@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-31T11:45:16Z",
-  "dateFrom": "2026-12-31",
-  "dateTo": "2027-01-14",
+  "generatedAt": "2027-01-01T11:59:04Z",
+  "dateFrom": "2027-01-01",
+  "dateTo": "2027-01-15",
   "matches": [
-    {
-      "kickoff": "2027-01-02T15:00:00Z",
-      "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Ipswich Town FC"
-    },
     {
       "kickoff": "2027-01-02T15:00:00Z",
       "league": "Premier League",
       "home": "Liverpool FC",
       "away": "Coventry City FC"
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Ipswich Town FC"
     },
     {
       "kickoff": "2027-01-02T16:00:00Z",
